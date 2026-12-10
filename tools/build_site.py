@@ -129,7 +129,7 @@ TRADES = [
         "tiles": [
             (
                 "clock",
-                "No heat at 9 PM",
+                "No heat at dinner time",
                 "A family with a dead furnace calls you first. If nobody answers, they call the next number they find.",
             ),
             (
@@ -711,7 +711,7 @@ def landing(d):
         <ul class="ticks">{
         ticks(
             [
-                "Every missed call gets one text from your business, in seconds",
+                "One text to each mobile caller you miss, in seconds (at most one a day; night calls get it the next morning)",
                 "Your own toll-free texting number, registered with the phone companies",
                 "Your choice of wording: from the business, or from you by first name",
                 "An alert on your cell for each missed call: their number, the time and the voicemail",
@@ -794,7 +794,7 @@ def landing(d):
       </details>
       <details>
         <summary>Is it legal?</summary>
-        <div><p>It's built to follow the texting rules. The text is informational, not marketing, and only goes to someone who just called your business. Your greeting tells callers a text is coming. Every text has your business name and "Reply STOP to opt out", and STOP always works. Your texting number is registered with the phone companies before any text goes out, texts only go out during daytime hours, and each caller gets at most one text a day.</p>
+        <div><p>It's built to follow the texting rules. The text is informational, not marketing, and only goes to someone who just called your business. When a text is coming, the greeting says so. Every text has your business name and "Reply STOP to opt out", and STOP always works. Your texting number is registered with the phone companies before any text goes out, texts only go out during daytime hours, and each caller gets at most one text a day.</p>
         <p>I'm not a lawyer, and this isn't legal advice. If you have a special situation, ask your own lawyer. The details are in my <a href="{
         rel
     }sms-terms.html">texting terms</a>.</p></div>
@@ -820,7 +820,7 @@ def landing(d):
     <div>
       <p class="eyebrow">Who you'll work with</p>
       <h2 id="about-h">A real person in Norfolk, Virginia</h2>
-      <p class="section-lead">I'm Connor Haas. Local Lead Keeper is my own small business, a registered assumed name in Virginia. I set up every client myself, and you deal with me directly by email or phone.</p>
+      <p class="section-lead">I'm Connor Haas. Local Lead Keeper is my own small business, a registered assumed name in Virginia. I set up every client myself, and you deal with me directly by email.</p>
       <p>I'm new, so you won't find reviews here yet, and I won't fake any. Instead you get a setup promise, no long-term contract, and a status page that shows every step.</p>
     </div>
     <div class="trust-card">
