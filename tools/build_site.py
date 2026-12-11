@@ -741,7 +741,7 @@ def landing(d):
           <li><p>We run a test call. Then you're live, usually within a week of signing up.</p></li>
         </ol>
         <div class="promise">
-          <p><strong>My setup promise:</strong> if I can't get your setup working, I refund your $80 setup fee. No long-term contract. Your phone number was always yours and stays yours.</p>
+          <p><strong>My setup promise:</strong> if I can't get your setup working, you get back everything you paid: the $80 setup and your first month. No long-term contract. Your phone number was always yours and stays yours.</p>
         </div>
       </div>
     </div>
@@ -786,11 +786,11 @@ def landing(d):
       </details>
       <details>
         <summary>Can I cancel anytime?</summary>
-        <div><p>Yes. It's month to month: email me and your plan ends 30 days later. No long-term contract and no cancellation fee. When you leave, you turn off the forwarding (I'll send the steps) and your phone works just like before.</p></div>
+        <div><p>Yes. It's month to month: email me and your plan ends 30 days later. If a monthly charge lands inside those 30 days, it's a full month and your text-back stays on until that month ends. No long-term contract and no cancellation fee. When you leave, you turn off the forwarding (I'll send the steps) and your phone works just like before.</p></div>
       </details>
       <details>
         <summary>What if you can't get it working?</summary>
-        <div><p>Then I refund your $80 setup fee. For example: if the phone companies won't approve your texting number, or your phone company can't forward your missed calls to it. Normal cancellations don't get the setup fee back.</p></div>
+        <div><p>Then you get back everything you paid: the $80 setup and your first month. For example: if the phone companies won't approve your texting number, or your phone company can't forward your missed calls to it. Normal cancellations don't get a refund.</p></div>
       </details>
       <details>
         <summary>Is it legal?</summary>
@@ -827,7 +827,7 @@ def landing(d):
       <ul class="ticks">{
         ticks(
             [
-                "Setup fee refunded if I can't get it working",
+                "Everything refunded if I can't get it working",
                 "Month to month, 30 days' notice to cancel",
                 "Your phone number stays yours",
                 "No marketing texts to your customers, ever",
