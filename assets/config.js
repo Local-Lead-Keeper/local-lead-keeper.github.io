@@ -20,5 +20,5 @@ window.LLK_CONFIG = {
 
   // The site's main web address, ending with a slash. Used for search-engine tags, the share picture and the sitemap.
   // To switch domains: change it here, then run  python tools/build_site.py  (rewrites every page + sitemap.xml + robots.txt).
-  SITE_BASE: "https://local-lead-keeper.github.io/",
+  SITE_BASE: "https://localleadkeeper.com/",
 };

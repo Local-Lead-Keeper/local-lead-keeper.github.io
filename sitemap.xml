@@ -1,39 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://local-lead-keeper.github.io/</loc>
+    <loc>https://localleadkeeper.com/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/hvac/</loc>
+    <loc>https://localleadkeeper.com/hvac/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/plumbing/</loc>
+    <loc>https://localleadkeeper.com/plumbing/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/electrical/</loc>
+    <loc>https://localleadkeeper.com/electrical/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/roofing/</loc>
+    <loc>https://localleadkeeper.com/roofing/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/welding/</loc>
+    <loc>https://localleadkeeper.com/welding/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/privacy.html</loc>
+    <loc>https://localleadkeeper.com/privacy.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/terms.html</loc>
+    <loc>https://localleadkeeper.com/terms.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://local-lead-keeper.github.io/sms-terms.html</loc>
+    <loc>https://localleadkeeper.com/sms-terms.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://localleadkeeper.com/sms-opt-in.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

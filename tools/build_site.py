@@ -882,6 +882,11 @@ LEGAL = [
         "Texting Terms | Local Lead Keeper",
         "Texting terms for the Local Lead Keeper missed-call text-back: who gets a text, how often, quiet hours, and how to stop (STOP) or get help (HELP).",
     ),
+    (
+        "sms-opt-in.html",
+        "How Callers Agree to Get Our Text | Local Lead Keeper",
+        "Step by step: how a caller agrees to get one text from the Local Lead Keeper missed-call text-back, and how to stop (STOP) or get help (HELP).",
+    ),
 ]
 AI_NOTE = "<!-- Draft by AI - lawyer review when affordable -->\n"
 

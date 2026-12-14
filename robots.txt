@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://local-lead-keeper.github.io/sitemap.xml
+Sitemap: https://localleadkeeper.com/sitemap.xml
